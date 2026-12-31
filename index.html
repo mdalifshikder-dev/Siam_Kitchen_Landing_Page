@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4b2117" />
+    <meta
+      name="description"
+      content="Siam Kitchen — ঘরোয়া স্বাদ, যত্নে তৈরি খাবার। অর্ডার করতে যোগাযোগ করুন।"
+    />
+    <title>Siam Kitchen | ঘরোয়া স্বাদের আয়োজন</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top navigation -->
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Siam Kitchen home">
+          <span class="brand-mark">SK</span>
+          <span>Siam <b>Kitchen</b><small>ঘরোয়া স্বাদের ঠিকানা</small></span>
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="মেনু খুলুন"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">হোম</a>
+          <a href="#menu">আমাদের মেনু</a>
+          <a href="#about">আমাদের সম্পর্কে</a>
+          <a href="#contact">যোগাযোগ</a>
+          <a
+            class="nav-cta"
+            href="https://wa.me/8801833516104"
+            target="_blank"
+            rel="noopener"
+            >অর্ডার করুন ↗</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero" id="home">
+        <div class="hero-shade"></div>
+        <div class="container hero-content">
+          <span class="eyebrow"
+            ><i></i> ভালোবাসা দিয়ে তৈরি, ঘরের মতো স্বাদ</span
+          >
+          <h1>প্রতিটি খাবারে<br /><em>ঘরোয়া ভালোবাসা</em></h1>
+          <p>
+            পরিচিত স্বাদ, যত্নের রান্না আর আপন মানুষের আতিথেয়তা—আপনার পছন্দের
+            খাবার পৌঁছে যাক আনন্দের আয়োজনে।
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu"
+              >মেনু দেখুন <span>↘</span></a
+            >
+            <a
+              class="btn btn-glass"
+              href="https://wa.me/8801833516104?text=আসসালামু%20আলাইকুম,%20Siam%20Kitchen%20থেকে%20অর্ডার%20করতে%20চাই।"
+              target="_blank"
+              rel="noopener"
+              >WhatsApp-এ কথা বলুন</a
+            >
+          </div>
+          <div class="hero-note">
+            <span>✦</span> ঘরোয়া আয়োজনের জন্য বিশেষভাবে প্রস্তুত
+          </div>
+        </div>
+        <div class="hero-stamp">
+          <span>FRESH</span><b>&</b><span>HOMEMADE</span>
+        </div>
+      </section>
+
+      <!-- Small highlights -->
+      <section class="highlights container" aria-label="আমাদের বিশেষত্ব">
+        <div class="highlight">
+          <span class="highlight-icon">♡</span>
+          <div><b>যত্নের রান্না</b><small>ঘরোয়া স্বাদের ছোঁয়া</small></div>
+        </div>
+        <div class="highlight">
+          <span class="highlight-icon">✦</span>
+          <div><b>পছন্দের আয়োজন</b><small>ছোট-বড় সব আয়োজন</small></div>
+        </div>
+        <div class="highlight">
+          <span class="highlight-icon">☏</span>
+          <div><b>সহজে অর্ডার</b><small>সরাসরি যোগাযোগ করুন</small></div>
+        </div>
+      </section>
+
+      <!-- Menu section -->
+      <section class="menu-section section-pad" id="menu">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow dark-eyebrow">SIAM KITCHEN MENU</span>
+            <h2>স্বাদের <em>পছন্দের তালিকা</em></h2>
+            <p>
+              আপনার পছন্দের খাবারটি বেছে নিন। দাম ও অর্ডারের বিস্তারিত জানতে
+              যোগাযোগ করুন।
+            </p>
+          </div>
+          <div class="filter-row" role="group" aria-label="খাবারের ধরন">
+            <button class="filter-btn active" data-filter="all">
+              সব খাবার
+            </button>
+            <button class="filter-btn" data-filter="rice">
+              ভাত ও বিরিয়ানি
+            </button>
+            <button class="filter-btn" data-filter="meat">মাংস</button>
+            <button class="filter-btn" data-filter="fish">মাছ</button>
+            <button class="filter-btn" data-filter="other">অন্যান্য</button>
+          </div>
+          <div class="food-grid" id="foodGrid">
+            <!-- Food cards: photo replace করতে শুধু img-এর src পরিবর্তন করুন -->
+            <article class="food-card" data-category="rice">
+              <div class="food-photo">
+                <img src="images/Polao.jpg" alt="পোলাও" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>পোলাও</h3>
+                <p>সুগন্ধি চালের নরম, ঝরঝরে আয়োজন—বিশেষ দিনের জন্য দারুণ।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=আসসালামু%20আলাইকুম,%20পোলাও%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="meat">
+              <div class="food-photo">
+                <img src="images/Jalmurgi.jpg" alt="জাল মুরগি" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>জাল মুরগি</h3>
+                <p>মসলার সুন্দর ঝাঁজে রান্না, ভাতের সঙ্গে জমে যায়।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=জাল%20মুরগি%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="rice">
+              <div class="food-photo">
+                <img
+                  src="images/Chicken Biriani.jpg"
+                  alt="চিকেন বিরিয়ানি"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-info">
+                <h3>চিকেন বিরিয়ানি</h3>
+                <p>সুগন্ধি মসলা, নরম মুরগি আর মজাদার বিরিয়ানির আয়োজন।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=চিকেন%20বিরিয়ানি%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="rice">
+              <div class="food-photo">
+                <img src="images/Tehary.jpg" alt="তেহারি" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>তেহারি</h3>
+                <p>ঘ্রাণে-স্বাদে ভরপুর, ঐতিহ্যবাহী তেহারির মজা।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=তেহারি%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="meat">
+              <div class="food-photo">
+                <img src="images/Beef.jpg" alt="বিফ" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>বিফ</h3>
+                <p>মসলা মাখানো যত্নের রান্না, ভাত বা পোলাওয়ের সঙ্গে উপভোগ্য।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=বিফ%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="meat">
+              <div class="food-photo">
+                <img
+                  src="images/Hash Vuna.jpg"
+                  alt="হাঁস ভুনা"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-info">
+                <h3>হাঁস ভুনা</h3>
+                <p>দেশি ঘরানার মসলায় কষানো, উৎসবের টেবিলে মানানসই।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=হাঁস%20ভুনা%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="meat">
+              <div class="food-photo">
+                <img
+                  src="images/Kala Vuna.jpg"
+                  alt="কালা ভুনা"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-info">
+                <h3>কালা ভুনা</h3>
+                <p>ঘন মসলা আর ধীরে কষানো ঐতিহ্যবাহী স্বাদের আয়োজন।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=কালা%20ভুনা%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="other">
+              <div class="food-photo">
+                <img src="images/Dal.jpg" alt="ডাল" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>ডাল</h3>
+                <p>সাধারণ খাবারের পরিপূর্ণ সঙ্গী—ঘরোয়া স্বাদের ডাল।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=ডাল%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="other">
+              <div class="food-photo">
+                <img src="images/Dala.jpg" alt="ডালা আয়োজন" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>ডালা আয়োজন</h3>
+                <p>৪ জন, ৬ জন অথবা ১২ জনের জন্য আয়োজন সাজিয়ে নিন।</p>
+                <div class="serving-options">
+                  <span>৪ জন</span><span>৬ জন</span><span>১২ জন</span>
+                </div>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=ডালা%20আয়োজনের%20দাম%20ও%20বিস্তারিত%20জানতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="meat">
+              <div class="food-photo">
+                <img
+                  src="images/Chicken Tikka.jpg"
+                  alt="চিকেন টিক্কা"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-info">
+                <h3>চিকেন টিক্কা</h3>
+                <p>মসলার মেরিনেশনে তৈরি মুখরোচক গ্রিলড স্বাদ।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=চিকেন%20টিক্কা%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="fish">
+              <div class="food-photo">
+                <img src="images/Hilsha.jpg" alt="ইলিশ" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>ইলিশ</h3>
+                <p>বাঙালির প্রিয় মাছের স্বাদে বিশেষ ঘরোয়া আয়োজন।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=ইলিশ%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="fish">
+              <div class="food-photo">
+                <img src="images/Rui.jpg" alt="রুই" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>রুই</h3>
+                <p>ঝোল বা ভুনা—পছন্দমতো রান্নার জন্য যোগাযোগ করুন।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=রুই%20মাছ%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="fish">
+              <div class="food-photo">
+                <img src="images/katla.jpg" alt="কাতলা" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>কাতলা</h3>
+                <p>পরিবারের খাবারের জন্য সুস্বাদু মাছের পদ।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=কাতলা%20মাছ%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="fish">
+              <div class="food-photo">
+                <img src="images/Pangash.jpg" alt="পাঙ্গাশ" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>পাঙ্গাশ</h3>
+                <p>ঝোল কিংবা ভুনা, আপনার পছন্দমতো আয়োজন।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=পাঙ্গাশ%20মাছ%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="fish">
+              <div class="food-photo">
+                <img src="images/Telapiya.jpg" alt="তেলাপিয়া" loading="lazy" />
+              </div>
+              <div class="food-info">
+                <h3>তেলাপিয়া</h3>
+                <p>সহজ, পরিচিত স্বাদের মাছের পদ।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=তেলাপিয়া%20মাছ%20অর্ডার%20করতে%20চাই।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="food-card" data-category="fish">
+              <div class="food-photo">
+                <img
+                  src="images/All Fish.jpg"
+                  alt="সব ধরনের মাছ"
+                  loading="lazy"
+                />
+              </div>
+              <div class="food-info">
+                <h3>সব ধরনের মাছ</h3>
+                <p>মাছের ধরন ও রান্নার পদ্ধতি জানিয়ে অর্ডার করুন।</p>
+                <a
+                  class="order-link"
+                  href="https://wa.me/8801833516104?text=অন্যান্য%20মাছের%20জন্য%20যোগাযোগ%20করছি।"
+                  target="_blank"
+                  rel="noopener"
+                  >দাম জানতে / অর্ডার করতে যোগাযোগ করুন <span>↗</span></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About / callout -->
+      <section class="about-section section-pad" id="about">
+        <div class="container about-layout">
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=85"
+              alt="ঘরোয়া রান্নার আয়োজন"
+              loading="lazy"
+            /><span class="about-seal">Made<br />with<br />love</span>
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow dark-eyebrow">A LITTLE ABOUT US</span>
+            <h2>খাবার শুধু খাবার নয়,<br /><em>এটা ভালোবাসার গল্প।</em></h2>
+            <p>
+              Siam Kitchen-এ আমরা ঘরোয়া স্বাদ আর আন্তরিকতার সঙ্গে খাবারের আয়োজন
+              করতে চাই। পরিবার, বন্ধু কিংবা ছোট-বড় অনুষ্ঠান—আপনার প্রয়োজন জানালে
+              আয়োজনের বিস্তারিত নিয়ে কথা বলব।
+            </p>
+            <div class="about-points">
+              <span>✓ পছন্দমতো খাবারের আয়োজন</span
+              ><span>✓ অর্ডারের আগে দাম ও বিস্তারিত জেনে নিন</span
+              ><span>✓ সরাসরি WhatsApp-এ যোগাযোগ</span>
+            </div>
+            <a class="btn btn-primary" href="#contact"
+              >যোগাযোগ করুন <span>↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section class="contact-section section-pad" id="contact">
+        <div class="container contact-layout">
+          <div class="contact-intro">
+            <span class="eyebrow">LET'S TALK FOOD</span>
+            <h2>আপনার আয়োজনের<br /><em>কথা বলুন আমাদের সঙ্গে।</em></h2>
+            <p>
+              অর্ডার, দাম অথবা খাবারের বিস্তারিত জানতে সরাসরি যোগাযোগ করুন। আমরা
+              আপনার সঙ্গে কথা বলে অর্ডার নিশ্চিত করব।
+            </p>
+            <div class="contact-methods">
+              <a
+                href="https://wa.me/8801833516104"
+                target="_blank"
+                rel="noopener"
+                ><span class="method-icon">✆</span
+                ><span
+                  ><small>WhatsApp / ফোন</small><b>+880 1833-516104</b></span
+                ><strong>↗</strong></a
+              >
+              <a href="mailto:ksiam.2248a@gmail.com"
+                ><span class="method-icon">✉</span
+                ><span><small>Email</small><b>ksiam.2248a@gmail.com</b></span
+                ><strong>↗</strong></a
+              >
+              <!-- Facebook page link: নিজের Facebook Page URL এখানে বসাবেন -->
+              <a
+                href="#"
+                class="facebook-placeholder"
+                target="_blank"
+                rel="noopener"
+                ><span class="method-icon">f</span
+                ><span
+                  ><small>Facebook Page</small
+                  ><b>আমাদের Facebook পেজ দেখুন</b></span
+                ><strong>↗</strong></a
+              >
+            </div>
+          </div>
+          <form class="order-form" id="orderForm">
+            <span class="form-kicker">QUICK ORDER INQUIRY</span>
+            <h3>অর্ডার সম্পর্কে জানান</h3>
+            <label for="customerName">আপনার নাম</label
+            ><input
+              id="customerName"
+              name="name"
+              type="text"
+              placeholder="আপনার নাম লিখুন"
+              required
+            />
+            <label for="customerPhone">ফোন নম্বর</label
+            ><input
+              id="customerPhone"
+              name="phone"
+              type="tel"
+              placeholder="আপনার ফোন নম্বর"
+              required
+            />
+            <label for="foodChoice">কোন খাবারটি চান?</label
+            ><select id="foodChoice" name="food" required>
+              <option value="">খাবার বেছে নিন</option>
+              <option>পোলাও</option>
+              <option>জাল মুরগি</option>
+              <option>চিকেন বিরিয়ানি</option>
+              <option>তেহারি</option>
+              <option>বিফ</option>
+              <option>হাঁস ভুনা</option>
+              <option>কালা ভুনা</option>
+              <option>ডালা আয়োজন</option>
+              <option>চিকেন টিক্কা</option>
+              <option>মাছ</option>
+              <option>ডাল</option>
+              <option>অন্যান্য</option>
+            </select>
+            <label for="orderDetails">অর্ডারের বিস্তারিত</label
+            ><textarea
+              id="orderDetails"
+              name="details"
+              rows="3"
+              placeholder="পরিমাণ, কয়জনের জন্য, পছন্দের তারিখ ইত্যাদি লিখুন"
+            ></textarea>
+            <button class="btn btn-primary submit-btn" type="submit">
+              WhatsApp-এ অর্ডার পাঠান <span>↗</span>
+            </button>
+            <p class="form-hint">
+              বাটনে চাপ দিলে WhatsApp খুলবে। সেখানে মেসেজটি পাঠিয়ে অর্ডার
+              নিশ্চিত করুন।
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#home"
+          ><span class="brand-mark">SK</span
+          ><span
+            >Siam <b>Kitchen</b><small>ঘরোয়া স্বাদের ঠিকানা</small></span
+          ></a
+        >
+        <p>ভালো খাবার, আপন মানুষের জন্য।</p>
+        <span class="copyright"
+          >© <span id="year"></span> Siam Kitchen. All rights reserved.</span
+        >
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp shortcut -->
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/8801833516104"
+      target="_blank"
+      rel="noopener"
+      aria-label="WhatsApp-এ যোগাযোগ করুন"
+      >✆</a
+    >
+    <script src="script.js"></script>
+  </body>
+</html>
